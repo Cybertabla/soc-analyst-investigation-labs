@@ -139,9 +139,28 @@ This project supports the study of:
 
 ## 9. Evidence and Investigation Results
 
-Practical investigation reports and screenshots will be added as the documentation is completed and verified.
+### Practical 01 — Investigation Baseline
 
-No investigation results or evidence will be fabricated.
+**Status:** Time Baseline Assessment Completed
+
+- Windows Server 2019 and Windows 11 time baselines
+- Windows Time Service synchronization analysis
+- External NIST time verification
+- Command syntax troubleshooting
+- SOC investigation findings and recommendations
+
+### Investigation Report
+
+[View Practical 01 — Investigation Baseline Report](reports/practical-01-investigation-baseline.md)
+
+### Supporting Evidence
+
+[View Technical Evidence Screenshots](screenshots/)
+
+Six original laboratory screenshots support the investigation findings.
+
+Additional practical reports will be published as the project progresses.
+
 
 ## 10. Ethical and Legal Disclaimer
 
